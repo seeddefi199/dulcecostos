@@ -1,0 +1,32 @@
+# Dependencias
+node_modules/
+
+# Compilación
+dist/
+dist-ssr/
+*.local
+
+# Pruebas y cobertura
+coverage/
+
+# Registros y variables de entorno
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.env
+.env.*
+!.env.example
+# La publishable key de Supabase es pública; la protección real está en RLS.
+!.env.production
+
+# Editores y sistema
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
